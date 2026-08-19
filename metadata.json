@@ -1,0 +1,6 @@
+{
+  "name": "Osei Slippers",
+  "description": "Modern, stylish, and professional online footwear store for premium slippers and slides with seamless shopping, cart, wishlist, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
